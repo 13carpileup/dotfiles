@@ -1,0 +1,9 @@
+# Local backups and editor artifacts.
+hypr/backups/
+*.bak
+*.bak-*
+*.previous
+*.log
+*.swp
+*~
+.codex

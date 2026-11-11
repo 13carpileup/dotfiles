@@ -1,0 +1,126 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 34,
+    "spacing": 0,
+    "modules-left": [
+        "hyprland/workspaces",
+        "idle_inhibitor",
+        "pulseaudio"
+    ],
+    "modules-center": [
+        "hyprland/window"
+    ],
+    "modules-right": [
+        "backlight",
+        "network",
+        "cpu",
+        "memory",
+        "temperature",
+        "battery",
+        "tray",
+        "clock"
+    ],
+    "hyprland/workspaces": {
+        "disable-scroll": true,
+        "all-outputs": true,
+        "format": "{name}",
+        "on-click": "activate",
+        "cursor": false
+    },
+    "idle_inhibitor": {
+        "format": "{icon}",
+        "format-icons": {
+            "activated": "󰐊 ",
+            "deactivated": "󰐌 "
+        },
+        "cursor": false
+    },
+    "pulseaudio": {
+        "format": "{icon} {volume}% | {format_source}",
+        "format-bluetooth": "{icon} {volume}% | {format_source}",
+        "format-muted": "󰝟 | {format_source}",
+        "format-source": " {volume}%",
+        "format-source-muted": "",
+        "format-icons": {
+            "headphone": " ",
+            "hands-free": "󰋎 ",
+            "headset": "󰋎 ",
+            "default": [
+                " ",
+                " ",
+                " "
+            ]
+        },
+        "on-click": "pavucontrol",
+        "cursor": false
+    },
+    "backlight": {
+        "format": "{icon} {percent}%",
+        "format-icons": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        "cursor": false
+    },
+    "network": {
+        "format-wifi": "  {essid}",
+        "format-ethernet": "󰈀 {ipaddr}",
+        "format-disconnected": "⚠ Disconnected",
+        "cursor": false
+    },
+    "cpu": {
+        "format": "󰍛 {usage}%",
+        "cursor": false
+    },
+    "memory": {
+        "format": "󰾆 {}%",
+        "cursor": false
+    },
+    "temperature": {
+        "format": "{icon} {temperatureC}°C",
+        "format-icons": [
+            "",
+            "",
+            ""
+        ],
+        "cursor": false
+    },
+    "battery": {
+        "bat": "BAT1",
+        "adapter": "ACAD",
+        "bat-compatibility": true,
+        "format": "{icon} {capacity}%",
+        "format-charging": " {capacity}%",
+        "format-plugged": " {capacity}%",
+        "format-full": " {capacity}%",
+        "format-icons": [
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+        "cursor": false
+    },
+    "clock": {
+        "timezone": "America/Phoenix",
+        "format": "󰃭 {:%H:%M}",
+        "tooltip-format": "<tt>{calendar}</tt>",
+        "cursor": false
+    },
+    "tray": {
+        "spacing": 10,
+        "cursor": false
+    },
+    "hyprland/window": {
+        "cursor": false
+    }
+}
